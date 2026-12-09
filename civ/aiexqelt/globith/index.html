@@ -187,6 +187,28 @@ dl.ro dt,dl.ro dd{padding:8px 0;border-top:1px solid var(--hairline);margin:0}
 .pal{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
 .pal i{display:block;aspect-ratio:1.6;border-radius:var(--r-sm)}
 .pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:56px;padding-top:24px;border-top:1px solid var(--hairline)}
+/* world page */
+.wsec{margin-top:clamp(44px,6vw,72px)}.wsec>.t-label{display:block}.wsec>.t-h1{margin:6px 0 0}.wsec>.lede{max-width:70ch;margin-top:12px}
+.wsky{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 48px;margin-top:22px;align-items:start}.wsky p+p{margin-top:12px}
+.wsky .moons{display:flex;gap:14px;align-items:center;margin-bottom:12px}.wsky .moons svg{width:46px;height:46px}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:22px}
+.wc{display:flex;flex-direction:column;background:var(--bg-raised);border:1px solid var(--hairline);border-radius:var(--r-md);overflow:hidden;scroll-margin-top:84px;transition:border-color .3s}
+.wc.flash{border-color:var(--gold)}.wc[hidden]{display:none}
+.wm{position:relative}.wimg{display:block;width:100%;padding:0;border:0;background:var(--bg-sunken);cursor:zoom-in}
+.wimg img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.wm .wimg.alt{position:absolute;right:10px;bottom:10px;width:36%;border:2px solid var(--bg-raised);border-radius:var(--r-sm);overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.45)}
+.wc .b{padding:16px 20px 20px}.wc .t-h2{color:var(--parchment);margin:4px 0 8px}.wc p{color:var(--ink-muted)}
+.wc .t-label a{color:inherit;text-decoration:none}.wc .t-label a:hover{color:var(--parchment)}
+.wc .ln{margin-top:12px;padding-top:10px;border-top:1px solid var(--hairline)}.wc .ln .t-label{margin-right:8px}
+.wfil{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}.wfil button{border:1px solid var(--hairline);background:none;color:var(--ink-muted);border-radius:var(--pill);padding:6px 14px;min-height:36px;cursor:pointer;font:500 15px var(--f-body)}
+.wfil button:hover{color:var(--parchment)}.wfil button.on{background:var(--violet-deep);color:var(--parchment);border-color:transparent}
+.wnotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:18px}
+.wtab{width:100%;border-collapse:collapse;margin-top:22px}.wtab th,.wtab td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--hairline)}
+.wtab th{font-weight:400}.wtab td .cr{display:flex;flex-wrap:wrap;gap:6px}.wtab td .cr a{text-decoration:none;color:var(--ink);border:1px solid var(--hairline);border-radius:var(--pill);padding:2px 11px;font-size:15px}
+.wtab td .cr a:hover{border-color:var(--gold);color:var(--parchment)}.wtab td .cr a i{font-style:normal;color:var(--ink-faint)}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(5,6,10,.93);display:grid;place-items:center;padding:3vw;cursor:zoom-out}.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:90vh;object-fit:contain;border-radius:var(--r-md)}.lb p{color:var(--ink-muted);margin-top:10px;text-align:center}
+@media(max-width:800px){.wsky{grid-template-columns:minmax(0,1fr)}.wtab thead{display:none}.wtab tr{display:block;border-top:1px solid var(--hairline);padding:10px 0}.wtab th,.wtab td{display:block;border:0;padding:3px 0}}
 /* typography view */
 .ty{border:1px solid var(--hairline);border-radius:var(--r-md);overflow:hidden;margin-top:28px;background:var(--bg-raised)}
 .ty.cur{border-color:var(--gold)}
@@ -221,7 +243,7 @@ footer img{height:48px;width:auto}
 <body>
 <header class="top"><div class="wrap">
 <a href="#home" aria-label="Arikuri home"><img class="mark" src="img/wordmark.png" alt="Arikuri"></a>
-<nav id="nav" class="t-label"><a href="#home" data-v="home">Thekan</a><a href="#map" data-v="map">Map</a><a href="#civilizations" data-v="civilizations">Civilizations</a><a href="#news" data-v="chronicle">News · Blog · Lore</a></nav>
+<nav id="nav" class="t-label"><a href="#home" data-v="home">Thekan</a><a href="#map" data-v="map">Map</a><a href="#civilizations" data-v="civilizations">Civilizations</a><a href="#world" data-v="world">World</a><a href="#news" data-v="chronicle">News · Blog · Lore</a></nav>
 </div></header>
 
 <main>
@@ -278,10 +300,11 @@ footer img{height:48px;width:auto}
 <section class="view" id="v-post"></section>
 <section class="view on" id="v-civ"><div class="wrap"><div class="band"><article class="spre"><p class="t-label"><a href="civ/aiexqelt/">Aiexqelt</a> · the command of Dexa</p><h1 class="t-h1">Enth</h1><p class="t-lead">Enth embraces the teaching of Dexa that only a single, absolute command stands between civilisation and collapse. It is the faith of generals and of those who expect to need them. Its realm, the Eniol Supremacy, takes the warrior path: lords hold their provinces by strength, keep elite retinues and regard leniency as the first sign of decay. The Quv of the Blouck serve it as levies. In script its vowels are stamped as upward triangles, in violet and gold.</p><h2 class="t-h2">The observers: Undeclared</h2><p>Enth has no teaching on the visitors.</p><p>Government: Eniol Supremacy. Realm: Kingdom of Buxcelul.</p></article></div></div></section>
 <section class="view" id="v-type"></section>
+<section class="view" id="v-world"></section>
 </main>
 
 <!--seo:index-->
-<nav class="sindex" aria-label="All pages"><div class="wrap t-small"><p><span class="t-label">Civilizations</span> <a href="civ/plith/">Plith</a> · <a href="civ/queekwa/">Queekwa</a> · <a href="civ/pfaunkti/">Pfaunkti</a> · <a href="civ/gleuncti/">Gleuncti</a> · <a href="civ/ioddrik/">Ioddrik</a> · <a href="civ/qormaic/">Qormaic</a> · <a href="civ/xacra/">Xacra</a> · <a href="civ/aiexqelt/">Aiexqelt</a> · <a href="civ/veuqrit/">Veuqrit</a> · <a href="civ/aelwrid/">Aelwrid</a> · <a href="civ/qieulbaia/">Qieulbaia</a> · <a href="civ/floicht/">Floicht</a> · <a href="civ/qeomoq/">Qeomoq</a> · <a href="civ/aigl/">Aigl</a> · <a href="civ/kioq/">Kioq</a> · <a href="civ/thramptith/">Thramptith</a> · <a href="civ/blouck/">Blouck</a> · <a href="civ/preolyth/">Preolyth</a> · <a href="civ/wusaun/">Wusaun</a> · <a href="civ/ogilek/">Ogilek</a> · <a href="civ/broulqen/">Broulqen</a></p><p><span class="t-label">Aiexqelt factions</span> <a href="civ/aiexqelt/onfengi/">Onfengi</a> · <a href="civ/aiexqelt/panth/">Panth</a> · <a href="civ/aiexqelt/globith/">Enth</a> · <a href="civ/aiexqelt/ailfaiebi/">Ailfaiebi</a></p><p><span class="t-label">Lore</span> <a href="lore/observer-analysis-aiexqelt-aigl/">Observer analysis: the Aiexqelt and the Aigl</a> · <a href="lore/aiexqelt-song/">Voikæld Qolmæi Xelvoi: Lament of the Four Crowns</a> · <a href="lore/words-of-the-huakken/">The Words of the HuakKen</a> · <a href="lore/chronicle-of-miocched/">The Chronicle of Miocched of Oumbor</a> · <a href="lore/treatise-of-gouelde/">The Treatise of Scholar Gouelde of Aikeq</a> · <a href="lore/survey-report-ak-7249/">Planetary Survey Report AK-7249</a></p><p><span class="t-label">News and blog</span> <a href="news/release-1-5-4/">Arms, texts, art and the Ulmpti</a> · <a href="news/release-1-5-3/">Civilization gameplay, part one</a> · <a href="news/release-1-5-2/">Balance and banners</a> · <a href="news/release-1-5-1/">Watchers and colours</a> · <a href="news/release-1-5/">The big map update</a> · <a href="news/release-1-4/">Scripts, arms and a new face</a> · <a href="blog/dev-diary-writing-systems/">Writing systems and the road ahead</a> · <a href="blog/dev-diary-a-different-kind-of/">The first dev diary</a></p></div></nav>
+<nav class="sindex" aria-label="All pages"><div class="wrap t-small"><p><span class="t-label">Civilizations</span> <a href="civ/plith/">Plith</a> · <a href="civ/queekwa/">Queekwa</a> · <a href="civ/pfaunkti/">Pfaunkti</a> · <a href="civ/gleuncti/">Gleuncti</a> · <a href="civ/ioddrik/">Ioddrik</a> · <a href="civ/qormaic/">Qormaic</a> · <a href="civ/xacra/">Xacra</a> · <a href="civ/aiexqelt/">Aiexqelt</a> · <a href="civ/veuqrit/">Veuqrit</a> · <a href="civ/aelwrid/">Aelwrid</a> · <a href="civ/qieulbaia/">Qieulbaia</a> · <a href="civ/floicht/">Floicht</a> · <a href="civ/qeomoq/">Qeomoq</a> · <a href="civ/aigl/">Aigl</a> · <a href="civ/kioq/">Kioq</a> · <a href="civ/thramptith/">Thramptith</a> · <a href="civ/blouck/">Blouck</a> · <a href="civ/preolyth/">Preolyth</a> · <a href="civ/wusaun/">Wusaun</a> · <a href="civ/ogilek/">Ogilek</a> · <a href="civ/broulqen/">Broulqen</a></p><p><span class="t-label">Aiexqelt factions</span> <a href="civ/aiexqelt/onfengi/">Onfengi</a> · <a href="civ/aiexqelt/panth/">Panth</a> · <a href="civ/aiexqelt/globith/">Enth</a> · <a href="civ/aiexqelt/ailfaiebi/">Ailfaiebi</a></p><p><span class="t-label">The world</span> <a href="world/">The world of Thekan</a></p><p><span class="t-label">Lore</span> <a href="lore/observer-analysis-aiexqelt-aigl/">Observer analysis: the Aiexqelt and the Aigl</a> · <a href="lore/aiexqelt-song/">Voikæld Qolmæi Xelvoi: Lament of the Four Crowns</a> · <a href="lore/words-of-the-huakken/">The Words of the HuakKen</a> · <a href="lore/chronicle-of-miocched/">The Chronicle of Miocched of Oumbor</a> · <a href="lore/treatise-of-gouelde/">The Treatise of Scholar Gouelde of Aikeq</a> · <a href="lore/survey-report-ak-7249/">Planetary Survey Report AK-7249</a></p><p><span class="t-label">News and blog</span> <a href="news/release-1-5-4/">Arms, texts, art and the Ulmpti</a> · <a href="news/release-1-5-3/">Civilization gameplay, part one</a> · <a href="news/release-1-5-2/">Balance and banners</a> · <a href="news/release-1-5-1/">Watchers and colours</a> · <a href="news/release-1-5/">The big map update</a> · <a href="news/release-1-4/">Scripts, arms and a new face</a> · <a href="blog/dev-diary-writing-systems/">Writing systems and the road ahead</a> · <a href="blog/dev-diary-a-different-kind-of/">The first dev diary</a></p></div></nav>
 <!--/seo:index-->
 <footer><div class="wrap"><img src="img/wordmark.png" alt="Arikuri"><span class="t-small">Exoplanet Arikuri-1A, a total conversion mod for Crusader Kings III.</span><a class="t-small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3367924326">Steam Workshop</a><a class="t-small" href="https://discord.gg/qACUxNQgS2">Discord</a><span class="t-small" style="margin-left:auto">Unofficial fan project. Crusader Kings III is a trademark of Paradox Interactive.</span></div></footer>
 
@@ -294,6 +317,7 @@ footer img{height:48px;width:auto}
   <label class="t-label"><input id="auto" type="checkbox">Autoplay</label>
 </div></div>
 <audio id="audio" preload="none"></audio>
+<div class="lb" id="lb" hidden><figure style="margin:0"><img alt=""><p class="t-small"></p></figure></div>
 
 <!--seo:boot--><script>window.__route="civ-aiexqelt-globith"</script><!--/seo:boot-->
 <script>
@@ -517,6 +541,46 @@ function facPage(f){
 }
 const eniolCrop=()=>{const bb=LAYERS.fac.bb;let b=[W,H,0,0];for(const k in bb){b=[Math.min(b[0],bb[k][0]),Math.min(b[1],bb[k][1]),Math.max(b[2],bb[k][2]),Math.max(b[3],bb[k][3])]}return padBox(b,.18)};
 
+/* ---------- world ---------- */
+const slug=n=>n.toLowerCase().replace(/[^a-z]+/g,'-');
+const civLink=k=>BY[k]?`<a href="#civ-${k}">${esc(BY[k].name)}</a>`:'';
+function worldView(){
+  const w=DATA.world,foc=w.focus||{};
+  const LANDS={};w.lands.forEach(([l,,cs])=>cs.forEach(c=>{const n=Array.isArray(c)?c[0]:c;(LANDS[n]=LANDS[n]||[]).push(l)}));(w.roam||[]).forEach(n=>LANDS[n]=['*']);
+  const pic=(p,n,i)=>{const f=p.f||p,pos=p.pos||foc[f.replace('world/','')];return `<button class="wimg${i?' alt':''}" data-full="art/${f}.jpg" data-cap="${esc(p.alt||n)}" aria-label="Open the picture: ${esc(p.alt||n)}"><img src="art/${f}.jpg" alt="${esc(p.alt||n)}" loading="lazy"${pos?` style="object-position:${pos}"`:''}></button>`};
+  const card=(n,label,text,pics,lands,land)=>`<article class="wc" id="w-${slug(n)}"${land?` data-lands="${esc(land.join('|'))}"`:''}><div class="wm">${pics.map((p,i)=>pic(p,n,i)).join('')}</div><div class="b"><div class="t-label">${label}</div><h3 class="t-h2">${esc(n)}</h3><p>${esc(text)}</p>${lands?`<p class="t-small muted ln"><span class="t-label">Lands</span>${esc(lands)}</p>`:''}</div></article>`;
+  const mounts=w.mounts.map(m=>card(m.name,(m.civs||[]).length?esc(m.people).replace(BY[m.civs[0]].name,civLink(m.civs[0])):esc(m.people),m.text,m.pics)).join('');
+  const beasts=w.beasts.map(([n,lang,sense,text,lands,pics])=>card(n,`${civLink(lang)} · “${esc(sense)}”`,text,pics,lands[0].toUpperCase()+lands.slice(1),LANDS[n]||['*'])).join('');
+  const crit=c=>{const [n,note]=Array.isArray(c)?c:[c];return `<a href="#world-${slug(n)}">${esc(n)}${note?` <i>(${esc(note)})</i>`:''}</a>`};
+  const tabs=[['sky','The sky'],['mounts','Mounts'],['bestiary','Bestiary'],['life','Daily life'],['lands','Lands']];
+  $('v-world').innerHTML=`<div class="wrap"><div class="band">
+  <div class="t-label obs">Atlas</div><h1 class="t-h1" style="margin:6px 0 0">The world of Thekan</h1>
+  <nav class="tabs t-label">${tabs.map(([k,l])=>`<a href="#world-${k}">${l}</a>`).join('')}</nav>
+  <p class="t-lead muted" style="max-width:66ch;margin-top:14px">${esc(w.intro)}</p>
+  ${w.note?`<p class="t-small note" style="max-width:66ch;opacity:.8">${esc(w.note)}</p>`:''}
+  <section class="wsec" id="w-sky"><span class="t-label obs">The sky</span><h2 class="t-h1">Two moons</h2><div class="wsky"><div>${w.sky.text.map(t=>`<p class="t-lead">${esc(t)}</p>`).join('')}</div>
+    <div class="card"><div class="moons">${MOONS}<span class="t-label">The greater and the lesser</span></div><dl class="ro">${w.sky.names.map(([k,n,s])=>`<dt class="t-label">${esc(BY[k].name)}</dt><dd class="t-value">${esc(n)}${s?`<span class="muted">, “${esc(s)}”</span>`:''}</dd>`).join('')}</dl></div></div></section>
+  <section class="wsec" id="w-mounts"><span class="t-label obs">Ridden and tamed</span><h2 class="t-h1">Mounts and tamed beasts</h2><div class="wgrid">${mounts}</div></section>
+  <section class="wsec" id="w-bestiary"><span class="t-label obs">Bestiary</span><h2 class="t-h1">The wild creatures</h2><p class="muted lede">Each creature is named by one people, in its own language; the sense of the name is given in quotes.</p>
+    <div class="wfil" role="group" aria-label="Show the creatures of one land"><button class="on" data-land="">All lands</button>${w.lands.map(([l])=>`<button data-land="${esc(l)}">${esc(l)}</button>`).join('')}</div>
+    <div class="wgrid" id="wbeasts">${beasts}</div>
+    <div class="wnotes"><div class="card"><h3 class="t-h3">The old one</h3><p>${esc(w.oldOne)}</p></div><div class="card"><h3 class="t-h3">Fliers</h3><p>${esc(w.fliers)}</p></div></div></section>
+  <section class="wsec" id="w-life"><span class="t-label obs">Daily life</span><h2 class="t-h1">Brew, herds and contests</h2><div class="cols" style="margin-top:22px">${w.life.map(([n,t])=>`<div class="card"><h3 class="t-h3">${esc(n)}</h3><p>${esc(t)}</p></div>`).join('')}</div></section>
+  <section class="wsec" id="w-lands"><span class="t-label obs">Lands</span><h2 class="t-h1">What lives where</h2>
+    <table class="wtab"><thead><tr><th class="t-label">Land</th><th class="t-label">Mostly</th><th class="t-label">Creatures</th></tr></thead><tbody>${w.lands.map(([l,m,cs])=>`<tr><th class="t-h3">${esc(l)}</th><td class="muted">${esc(m)}</td><td><div class="cr">${cs.map(crit).join('')}</div></td></tr>`).join('')}</tbody></table>
+    <p class="t-small note">${esc(w.landsNote)}</p></section>
+  </div></div>`;
+}
+function worldFilter(land){
+  document.querySelectorAll('.wfil button').forEach(b=>b.classList.toggle('on',b.dataset.land===land));
+  document.querySelectorAll('#wbeasts .wc').forEach(c=>{const ls=c.dataset.lands.split('|');c.hidden=!!land&&!ls.includes('*')&&!ls.includes(land)});
+}
+document.addEventListener('click',e=>{
+  const f=e.target.closest('.wfil button');if(f){worldFilter(f.dataset.land);return}
+  const p=e.target.closest('.wimg');if(p){const lb=$('lb');lb.querySelector('img').src=p.dataset.full;lb.querySelector('img').alt=p.dataset.cap;lb.querySelector('p').textContent=p.dataset.cap;lb.hidden=false;return}
+  if(e.target.closest('#lb'))$('lb').hidden=true});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('lb'))$('lb').hidden=true});
+
 /* ---------- router ---------- */
 let DATA=null;
 function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===id))}
@@ -530,6 +594,8 @@ function route(){
   else if(h==='news'||h==='blog'||h==='lore'){listView(h);show('v-list');nav='chronicle';title=h[0].toUpperCase()+h.slice(1)+' · Arikuri'}
   else if(h.startsWith('lore-')){listView('lore',h.slice(5));show('v-list');nav='chronicle';title='Lore · Arikuri';top=false}
   else if(/^(news|blog)-/.test(h)){const kind=h.slice(0,4),n=(kind==='news'?NEWS:BLOG).find(x=>x.id===h.slice(5));if(n){postView(kind,n);show('v-post');nav='chronicle';title=n.title+' · Arikuri'}else{location.hash=kind;return}}
+  else if(h==='world'||h.startsWith('world-')){worldView();show('v-world');nav='world';title='The world of Thekan · Arikuri';
+    const t=h.slice(6),el=t&&$('w-'+t);if(el){top=false;requestAnimationFrame(()=>{el.scrollIntoView({block:'start'});if(el.classList.contains('wc')){el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600)}})}}
   else{show('v-home');if(homeMap){homeMap.reset();syncLegend(0)}
     const anchors={map:'map-anchor',civilizations:'civ-anchor',features:'features'};if(anchors[h]){$(anchors[h]).scrollIntoView();nav=h;top=false}}
   if(top)window.scrollTo(0,0);document.title=title;
