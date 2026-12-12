@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../../">
+<title>The Veiled Dance · Arikuri</title>
+<!--seo:head-->
+<meta name="description" content="A first look at the Lineages of 1.6, told through the one the community chose on our Discord from all thirty-one: the Veiled Path, drum ravers of Thekan.">
+<link rel="canonical" href="https://arikuri-world.github.io/blog/the-veiled-dance/">
+<meta property="og:site_name" content="Arikuri">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Veiled Dance · Arikuri">
+<meta property="og:description" content="A first look at the Lineages of 1.6, told through the one the community chose on our Discord from all thirty-one: the Veiled Path, drum ravers of Thekan.">
+<meta property="og:url" content="https://arikuri-world.github.io/blog/the-veiled-dance/">
+<meta property="og:image" content="https://arikuri-world.github.io/art/veiled-dance.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e1118">
+<!--/seo:head-->
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{color-scheme:dark;
+--bg:#0f1119;--bg-raised:#181b27;--ink:#f1e9dc;--ink-muted:#b7aec4;--ink-faint:#8f879c;
+--violet:#a796d3;--violet-deep:#3d3366;--night-bar:#12133a;--parchment:#fae6cf;--observer:#a99cf3;--gold:#e4c46a;
+--liung:#2e0575;--liung-glow:#7b54f0;--floicht:#2a0080;--smoke:#b9a9e6;--ember:#e39a4b;--sick:#8fae6a;
+--f-display:"Alegreya SC",Georgia,serif;--f-head:"Alegreya",Georgia,serif;--f-body:"Alegreya Sans",system-ui,sans-serif;--f-data:"Jura",system-ui,sans-serif;
+--pill:999px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--f-body);overflow-x:clip}
+a{color:var(--violet)}
+img{display:block;max-width:100%}
+h1,h2,h3,h4,p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.narrow{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}
+.t-banner{font-family:var(--f-display);font-weight:500;letter-spacing:.03em;line-height:1;font-size:clamp(44px,7vw,88px)}
+.t-h1{font-family:var(--f-head);font-weight:600;font-size:clamp(30px,3.6vw,42px);line-height:1.12;text-wrap:balance}
+.t-h2{font-family:var(--f-head);font-weight:600;font-size:clamp(24px,2.6vw,31px);line-height:1.2;text-wrap:balance}
+.t-h3{font-family:var(--f-head);font-weight:600;font-size:21px;line-height:1.25}
+.t-quote{font-family:var(--f-head);font-style:italic;font-size:20px;line-height:1.55}
+.t-lead{font-size:20px;line-height:1.55}
+.t-small{font-size:15px;line-height:1.5}
+.t-label{font-family:var(--f-data);font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint)}
+.muted{color:var(--ink-muted)}.obs{color:var(--observer)}
+/* header, line-less */
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(180deg,rgba(18,19,58,.96),rgba(18,19,58,.80));backdrop-filter:blur(8px)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:60px}
+.top .mark{height:38px;width:auto}
+.top nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+.top nav a{color:var(--ink-muted);text-decoration:none;padding:10px 12px;border-radius:var(--pill)}
+.top nav a:hover,.top nav a.on{color:var(--parchment);background:var(--violet-deep)}
+.draft{background:linear-gradient(90deg,transparent,rgba(200,56,74,.35),transparent);text-align:center;padding:6px 0;color:var(--parchment)}
+/* hero: the picture melts into the page on every side */
+.hero{position:relative;min-height:min(78vh,720px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;z-index:-2;
+  -webkit-mask-image:radial-gradient(120% 95% at 62% 35%,#000 45%,transparent 92%);mask-image:radial-gradient(120% 95% at 62% 35%,#000 45%,transparent 92%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,var(--bg) 0%,rgba(15,17,25,.82) 26%,rgba(15,17,25,0) 58%),
+  linear-gradient(180deg,rgba(15,17,25,0) 50%,rgba(15,17,25,.7) 80%,var(--bg) 100%)}
+.hero .copy{max-width:600px;padding-bottom:clamp(36px,6vw,72px)}
+.hero .t-banner{color:var(--parchment);text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.hero .t-lead{color:var(--parchment);margin-top:18px;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.hero .t-label{color:var(--smoke)}
+/* sections */
+section{padding:clamp(48px,7vw,96px) 0;position:relative}
+section.glow{background:radial-gradient(closest-side at 50% 30%,rgba(46,5,117,.40),transparent)}
+section.deep{background:linear-gradient(180deg,transparent,rgba(46,5,117,.22) 20%,rgba(46,5,117,.22) 80%,transparent)}
+.kicker{margin-bottom:10px;color:var(--smoke)}
+.prose p{margin-top:16px}
+.prose p:first-of-type{margin-top:18px}
+/* tiles: soft fills, no lines */
+.grid{display:grid;gap:14px;margin-top:32px}
+.g5{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.outcomes>div{padding:4px 2px}.outcomes p+p{margin-top:6px}
+.rite4{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px 26px;margin-top:32px}.rite4 .c-marks{grid-column:1;grid-row:1}.rite4 .c-gifts{grid-column:3;grid-row:1}.rite4 .c-harm{grid-column:2;grid-row:1}.rite4 .d-holder{grid-column:1;grid-row:2}.rite4 .d-body{grid-column:2/4;grid-row:2}.rite4 p+p{margin-top:6px}
+@media(max-width:760px){.rite4{grid-template-columns:1fr}.rite4>div{grid-column:1!important;grid-row:auto!important}}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+/* groups */
+.groups .grp{font:inherit;color:inherit;text-align:left;border:0;cursor:pointer;transition:transform .2s,background .2s}
+.groups .grp .cnt{display:block;margin-top:10px;color:var(--gc);letter-spacing:.06em}
+.groups .grp .ico{background:radial-gradient(circle,color-mix(in srgb,var(--gc) 60%,transparent),transparent 70%)}
+.groups .grp:hover,.groups .grp.on{transform:translateY(-3px);background:linear-gradient(160deg,color-mix(in srgb,var(--gc) 45%,transparent),rgba(24,27,39,.35))}
+.gpanels{margin-top:22px;min-height:230px}
+.gpanel{display:none;padding:22px 26px;border-radius:14px;background:radial-gradient(ellipse 70% 120% at 0% 0%,color-mix(in srgb,var(--gc) 18%,transparent),transparent 70%)}
+.gpanel.on{display:block;animation:gfade .35s ease}
+@keyframes gfade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.gpanel ul{list-style:none;margin:12px 0 0;padding:0;columns:2;column-gap:40px}
+.gpanel li{display:flex;align-items:center;gap:12px;padding:7px 0;break-inside:avoid;color:var(--parchment)}
+.gpanel li i{flex:none;width:30px;height:30px;background:var(--gc);-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
+.gpanel li.vp{font-weight:600}.gpanel li.vp:after{content:"chosen by the community";font-size:12px;color:var(--smoke);letter-spacing:.04em;margin-left:4px}
+@media(max-width:640px){.gpanel ul{columns:1}}
+.tile{padding:22px 22px 24px;border-radius:14px;background:linear-gradient(160deg,rgba(61,51,102,.55),rgba(24,27,39,.35))}
+.tile.hot{background:linear-gradient(160deg,rgba(123,84,240,.45),rgba(46,5,117,.35))}
+.tile .t-h3{margin:6px 0 8px}
+.tile p{color:var(--ink-muted)}
+.tile .ico{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,rgba(185,169,230,.5),rgba(185,169,230,0) 70%);font-size:22px}
+/* pattern stack */
+.stack{display:grid;gap:0;margin:34px auto 0;max-width:1000px}
+.layer{position:relative;display:grid;grid-template-columns:230px 1fr;gap:0 28px;align-items:start;padding:28px 30px;
+}
+.layer .t-h3{color:var(--parchment);display:flex;align-items:center;gap:12px;line-height:1.3;margin-top:2px}
+.layer .t-h3:before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle,#e8dcff,var(--c) 60%,transparent 75%)}
+.layer p{color:var(--ink-muted)}
+.layer .in-vp{grid-column:2;margin-top:12px;color:var(--parchment)}.layer .in-vp .t-label{display:block;color:var(--smoke);margin-bottom:4px}
+@media(max-width:640px){.layer{grid-template-columns:1fr;padding:22px 18px}.layer .t-h3{margin-bottom:8px}.layer .in-vp{grid-column:1}}
+/* flow of the dance */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;margin-top:36px;counter-reset:s}
+.step{padding:22px 18px;position:relative;background:radial-gradient(closest-side at 50% 35%,rgba(123,84,240,.30),transparent)}
+.step:before{counter-increment:s;content:counter(s);font:600 34px var(--f-display);color:var(--liung-glow);display:block;margin-bottom:6px;opacity:.9}
+.step .t-h3{font-size:19px;margin-bottom:6px}
+.step p{color:var(--ink-muted);font-size:15.5px}
+/* outcome cloud */
+.cloud{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;justify-content:center}
+.o{border-radius:var(--pill);padding:10px 20px;font-family:var(--f-head);font-weight:600;color:var(--parchment)}
+.o small{display:block;font:500 12px var(--f-data);letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.o.boon{background:radial-gradient(circle at 30% 30%,rgba(228,196,106,.55),rgba(228,196,106,.12))}
+.o.mark{background:radial-gradient(circle at 30% 30%,rgba(123,84,240,.7),rgba(46,5,117,.3))}
+.o.harm{background:radial-gradient(circle at 30% 30%,rgba(143,174,106,.45),rgba(60,70,50,.25))}
+.o.rare{background:radial-gradient(circle at 30% 30%,rgba(200,56,74,.45),rgba(80,20,30,.25))}
+.o.big{font-size:20px;padding:14px 26px}.o.mid{font-size:17px}.o.sm{font-size:15px;opacity:.9}
+.legend{display:flex;gap:22px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.legend span:before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px;background:var(--d)}
+/* dial gauges, directions only */
+.dials{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:34px}
+.dial .bar{height:14px;border-radius:var(--pill);margin:12px 0 8px;background:linear-gradient(90deg,rgba(185,169,230,.06),var(--g,#7b54f0))}
+.dial .ends{display:flex;justify-content:space-between}
+/* three views */
+.view{padding:28px 26px;border-radius:18px;background:linear-gradient(180deg,rgba(61,51,102,.5),rgba(15,17,25,0))}
+.view .eye{font:600 13px var(--f-data);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.view ul{margin:14px 0 0;padding-left:18px;color:var(--ink-muted)}
+.view li{margin-top:8px}
+/* card of identity */
+.idcard.creed{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.idcard.creed figure{order:-1}
+.idcard{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:30px}
+@media(max-width:820px){.idcard{grid-template-columns:1fr}}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:10px 22px}
+.facts dt{font:600 12px var(--f-data);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);padding-top:4px}
+.facts dd{margin:0;font-family:var(--f-head);font-size:19px}
+.blend{position:relative;border-radius:0;overflow:hidden}
+.blend img{width:100%;-webkit-mask-image:radial-gradient(closest-side,#000 40%,transparent);mask-image:radial-gradient(closest-side,#000 40%,transparent)}
+.blend figcaption{text-align:center;margin-top:-10px}
+/* quote */
+.pull{margin:40px auto 0;max-width:760px;text-align:center;padding:30px 20px;background:radial-gradient(closest-side,rgba(46,5,117,.5),transparent)}
+.pull .t-quote{color:var(--parchment);font-size:23px}
+/* placeholder for the in-game window */
+.ph{margin-top:34px;aspect-ratio:16/9;max-height:560px;width:100%;display:grid;place-items:center;text-align:center;padding:24px;
+  background:radial-gradient(closest-side,rgba(123,84,240,.32),rgba(15,17,25,0)),repeating-linear-gradient(135deg,rgba(255,255,255,.02) 0 14px,transparent 14px 28px);-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent);mask-image:radial-gradient(closest-side,#000 55%,transparent)}
+.ph .t-h3{color:var(--parchment)}
+/* map identity */
+.mapid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;margin-top:34px}
+.mapid .dot{width:72px;height:72px;border-radius:50%;margin-bottom:14px;background:radial-gradient(circle,var(--d) 0%,rgba(0,0,0,0) 70%)}
+.kin{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,40px);flex-wrap:wrap;margin-top:34px}
+.kin .n{padding:18px 24px;border-radius:50%;width:170px;height:170px;display:grid;place-items:center;text-align:center;font-family:var(--f-head);font-weight:600;font-size:18px;
+  background:radial-gradient(circle,rgba(123,84,240,.55),rgba(46,5,117,.08) 70%)}
+.kin .n.me{width:200px;height:200px;font-size:21px;background:radial-gradient(circle,rgba(123,84,240,.85),rgba(46,5,117,.12) 72%)}
+.kin .tie{font:600 12px var(--f-data);letter-spacing:.16em;color:var(--smoke);text-transform:uppercase}
+.note{color:var(--ink-faint);font-size:14.5px;margin-top:22px}
+footer{padding:50px 0 60px;background:linear-gradient(180deg,transparent,rgba(18,19,58,.6))}
+footer .wrap{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+footer img{height:30px;width:auto}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a href="#home" aria-label="Arikuri home"><img class="mark" src="img/wordmark.png" alt="Arikuri"></a>
+<nav class="t-label"><a href="#home">Thekan</a><a href="#map">Map</a><a href="#civilizations">Civilizations</a><a href="world/">World</a><a href="#blog" class="on">News · Blog · Lore</a></nav>
+</div></header>
+
+<div class="hero">
+  <img src="blog/the-veiled-dance/veiled-dance-rite.jpg?v=4" alt="Nouhlicht of the Veiled Path sweeps the violet smoke with his staff while feast guests recoil in fear">
+  <div class="wrap"><div class="copy">
+    <p class="t-label">Dev diary · Lineages · 1.6</p>
+    <h1 class="t-banner">The Veiled Dance</h1>
+    <p class="t-lead">A first look at the Lineages of 1.6, told through the one the community chose on our Discord from all thirty-one: the Veiled Path, drum ravers of Thekan.</p>
+  </div></div>
+</div>
+
+<!-- 1. lineages -->
+<section class="glow"><div class="narrow prose">
+  <p class="t-label kicker">Part one · Lineages</p>
+  <h2 class="t-h1">The story side of the landless</h2>
+  <p>Lineages arrive with 1.6, the big update that gives Arikuri its story layer. Each is a landless camp that carries a teaching, an art, a technique or a philosophy, passed from holder to holder the way the old Chinese schools of philosophy and martial arts passed theirs from master to disciple. It has its own holder, family, faith and purpose, and a weight on the map that no ordinary camp has. The price: it cannot settle until its holder abolishes the Lineage.</p>
+</div>
+<div class="wrap">
+  <div class="grid g5 groups">
+    <button class="tile grp on" data-g="voices" style="--gc:#7b54f0"><div class="ico">◈</div><h3 class="t-h3">Voices</h3><p>Travelling heretics, each carrying a faith of its own.</p><span class="t-small cnt">7 Lineages</span></button>
+    <button class="tile grp" data-g="raiders" style="--gc:#c8384a"><div class="ico">⚔</div><h3 class="t-h3">Raiders</h3><p>Outlaws, avengers and schemers.</p><span class="t-small cnt">9 Lineages</span></button>
+    <button class="tile grp" data-g="swords" style="--gc:#8aa6cf"><div class="ico">⛨</div><h3 class="t-h3">Swords</h3><p>Hosts for hire and guardians.</p><span class="t-small cnt">6 Lineages</span></button>
+    <button class="tile grp" data-g="sages" style="--gc:#8fae6a"><div class="ico">✦</div><h3 class="t-h3">Sages</h3><p>Healers, scholars and makers.</p><span class="t-small cnt">4 Lineages</span></button>
+    <button class="tile grp" data-g="wayfarers" style="--gc:#e4c46a"><div class="ico">➶</div><h3 class="t-h3">Wayfarers</h3><p>Guides, givers and matchmakers.</p><span class="t-small cnt">5 Lineages</span></button>
+  </div>
+  <div class="gpanels">
+    <div class="gpanel on" data-g="voices" style="--gc:#7b54f0"><p class="t-label" style="color:#7b54f0">Voices</p><ul><li class="vp"><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/veiled_path.png);mask-image:url(blog/the-veiled-dance/signs/veiled_path.png)"></i>Veiled Path</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/riders_of_ghurcab.png);mask-image:url(blog/the-veiled-dance/signs/riders_of_ghurcab.png)"></i>Riders of Ghurcab</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/sisters_of_the_squall.png);mask-image:url(blog/the-veiled-dance/signs/sisters_of_the_squall.png)"></i>Sisters of the Squall</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/revel_of_undoing.png);mask-image:url(blog/the-veiled-dance/signs/revel_of_undoing.png)"></i>Revel of Undoing</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/sky_watch.png);mask-image:url(blog/the-veiled-dance/signs/sky_watch.png)"></i>Sky Watch</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/gelveas_assize.png);mask-image:url(blog/the-veiled-dance/signs/gelveas_assize.png)"></i>Gelvea's Assize</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/celestial_heralds.png);mask-image:url(blog/the-veiled-dance/signs/celestial_heralds.png)"></i>Celestial Heralds</li></ul></div>
+    <div class="gpanel" data-g="raiders" style="--gc:#c8384a"><p class="t-label" style="color:#c8384a">Raiders</p><ul><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/last_verdict.png);mask-image:url(blog/the-veiled-dance/signs/last_verdict.png)"></i>Last Verdict</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/vigil_of_kelmaion.png);mask-image:url(blog/the-veiled-dance/signs/vigil_of_kelmaion.png)"></i>Vigil of Kelmaion</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/exiled.png);mask-image:url(blog/the-veiled-dance/signs/exiled.png)"></i>The Exiled</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/hushed.png);mask-image:url(blog/the-veiled-dance/signs/hushed.png)"></i>The Hushed</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/laughing_wagons.png);mask-image:url(blog/the-veiled-dance/signs/laughing_wagons.png)"></i>Laughing Wagons</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/flesh_eaters.png);mask-image:url(blog/the-veiled-dance/signs/flesh_eaters.png)"></i>The Flesh-Eaters</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/poor_mens_justice.png);mask-image:url(blog/the-veiled-dance/signs/poor_mens_justice.png)"></i>The Poor Men's Justice</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/uncounted.png);mask-image:url(blog/the-veiled-dance/signs/uncounted.png)"></i>The Uncounted</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/masked_tide.png);mask-image:url(blog/the-veiled-dance/signs/masked_tide.png)"></i>Masked Tide</li></ul></div>
+    <div class="gpanel" data-g="swords" style="--gc:#8aa6cf"><p class="t-label" style="color:#8aa6cf">Swords</p><ul><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/defenders_of_the_sacred_wells.png);mask-image:url(blog/the-veiled-dance/signs/defenders_of_the_sacred_wells.png)"></i>Defenders of the Sacred Wells</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/shield_of_mmate.png);mask-image:url(blog/the-veiled-dance/signs/shield_of_mmate.png)"></i>Shield of Mmate</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/grevos_hail.png);mask-image:url(blog/the-veiled-dance/signs/grevos_hail.png)"></i>Grevo's Hail</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/emergent_herd.png);mask-image:url(blog/the-veiled-dance/signs/emergent_herd.png)"></i>Emergent Herd</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/unsworn.png);mask-image:url(blog/the-veiled-dance/signs/unsworn.png)"></i>The Unsworn</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/host_of_vruaglict.png);mask-image:url(blog/the-veiled-dance/signs/host_of_vruaglict.png)"></i>Host of Vruaglict</li></ul></div>
+    <div class="gpanel" data-g="sages" style="--gc:#8fae6a"><p class="t-label" style="color:#8fae6a">Sages</p><ul><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/great_assayer_of_aikeq.png);mask-image:url(blog/the-veiled-dance/signs/great_assayer_of_aikeq.png)"></i>Great Assayer of Aikeq</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/all_things_and_oddities.png);mask-image:url(blog/the-veiled-dance/signs/all_things_and_oddities.png)"></i>All Things and Oddities</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/chroniclers_of_oumbor.png);mask-image:url(blog/the-veiled-dance/signs/chroniclers_of_oumbor.png)"></i>Chroniclers of Oumbor</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/gliaddriunns_masons.png);mask-image:url(blog/the-veiled-dance/signs/gliaddriunns_masons.png)"></i>Gliaddriunn's Masons</li></ul></div>
+    <div class="gpanel" data-g="wayfarers" style="--gc:#e4c46a"><p class="t-label" style="color:#e4c46a">Wayfarers</p><ul><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/wandering_court.png);mask-image:url(blog/the-veiled-dance/signs/wandering_court.png)"></i>Wandering Court</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/halcras_seekers.png);mask-image:url(blog/the-veiled-dance/signs/halcras_seekers.png)"></i>Halcra's Seekers</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/ring_bearers.png);mask-image:url(blog/the-veiled-dance/signs/ring_bearers.png)"></i>Ring Bearers</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/mist_wardens.png);mask-image:url(blog/the-veiled-dance/signs/mist_wardens.png)"></i>Mist Wardens</li><li><i style="-webkit-mask-image:url(blog/the-veiled-dance/signs/unbowed_blades.png);mask-image:url(blog/the-veiled-dance/signs/unbowed_blades.png)"></i>Unbowed Blades</li></ul></div>
+  </div>
+</div></section>
+
+<!-- 2. patterns -->
+<section><div class="narrow prose">
+  <p class="t-label kicker">Part two · Patterns and dials</p>
+  <h2 class="t-h1">Many patterns, one Lineage's values</h2>
+  <p>Behind the Lineages sit patterns: shared mechanics such as a group, an activity or a kind of camp, which keep thirty-one Lineages easy to maintain and to balance. Each pattern has dials, one choice or one strength each, set to that Lineage's own values, and some patterns only set dials, choosing a Lineage's group, faith or camp.</p>
+  <p>In play, a Lineage's patterns show up in two ways. Most are decisions, on cooldowns from short to long: its activity is the weightiest and rarest, and a few lesser ones can be used far more often. The rest quietly change how the Lineage relates to others, and how its own decisions work.</p>
+  <p class="t-lead" style="margin:26px 0;color:var(--parchment)">Yet a Lineage's character lives in its flavour: in the values of its own dials, and in what belongs to no pattern at all, its treasure, the look of its rite, its names, and its own scenes, events and choices. That storytelling keeps every Lineage rich, complex and unique, while the patterns underneath keep its weight on the map and its power in balance.</p>
+  <p>Whether you only watch the map, receive a Lineage at your court as a landed lord, or play one yourself, it has its own effect. The Veiled Path below shows how.</p>
+</div></section>
+
+<!-- 3. real-world parallel -->
+<section class="deep"><div class="narrow prose">
+  <p class="t-label kicker">Part three · Under the romance, something real</p>
+  <h2 class="t-h1">Drums, smoke and flickering light</h2>
+  <p>True to science-fiction romance, each Lineage takes something people on Earth have really done and makes it larger than life. The Veiled Path starts from three of the oldest tools for changing the mind, put together in one smoke-filled hall: travelling freebooters who, long before the first feudal crowns, invented something like a rave. Heavy drums, thick smoke, light broken into flashes, and a dark art that is part dance, part martial form and part meditation.</p>
+</div>
+<div class="wrap"><div class="grid g3">
+  <div class="tile"><p class="t-label">Smoke</p><h3 class="t-h3">The brazier in the tent</h3><p>Herodotus wrote of Scythians throwing hemp onto red-hot stones inside closed felt tents and howling with delight. In the Pamir mountains, wooden braziers about 2,500 years old still hold residue of strong cannabis, buried beside harps.</p></div>
+  <div class="tile"><p class="t-label">Drums</p><h3 class="t-h3">The steady beat</h3><p>Steady drumming sits at the heart of trance rituals across the world. Researchers have linked long, repetitive rhythm to trance-like states in which time, self and the room seem to shift.</p></div>
+  <div class="tile"><p class="t-label">Light and motion</p><h3 class="t-h3">The flicker and the turn</h3><p>Light that flickers at the right pace makes the brain paint patterns that are not there; science calls it photic driving. Moving meditations such as Sufi whirling use the body itself to still the mind.</p></div>
+</div></div>
+<div class="narrow"><p class="t-small muted" style="opacity:.7;margin-top:22px">Echoes elsewhere: in the Florentine Codex, Aztec merchants ate mushrooms with honey at their feasts, then danced, wept and saw visions of what fate held for them. In Denmark, a tenth-century seeress was buried at Fyrkat with her staff and a pouch of henbane seeds, perhaps for burning into smoke. The tales of drug-crazed berserkers, though, remain only a guess.</p></div></section>
+
+<!-- 4. the veiled path -->
+<section class="glow"><div class="wrap">
+  <p class="t-label kicker">Part four · The community's choice</p>
+  <p class="t-small muted" style="margin-bottom:10px">Picked by the community on the Arikuri Discord server from the names of all thirty-one Lineages.</p>
+  <h2 class="t-h1">The Veiled Path</h2>
+  <div class="idcard">
+    <div class="prose">
+      <p class="t-lead">The drum ravers of Thekan: a Floicht camp of freebooters, drummers, charlatans and swordsmen who say that every image of the divine is a comforting lie. They do not run from the lie. They burn it, breathe it, drum it and dance inside it.</p>
+      <dl class="facts" style="margin-top:26px">
+        <dt>People</dt><dd>Floicht, from the Auric Barrens</dd>
+        <dt>Start</dt><dd>the Mistmire, on page 3 of the bookmarks, Omens in the Mist</dd>
+        <dt>Faith</dt><dd>Liungism, the darkest heresy within the Zdifft religion</dd>
+        <dt>Holder</dt><dd>Nouhlicht, Dancer of the Veil: a wrathful, cynical and ambitious witch in a purple robe</dd>
+        <dt>Treasure</dt><dd>the Incense Urn</dd>
+      </dl>
+    </div>
+    <figure class="blend" style="margin:0 auto;max-width:402px"><img src="blog/the-veiled-dance/bookmark-page3-nouhlicht.jpg?v=5" alt="Bookmark page 3, Omens in the Mist: Nouhlicht, holder of the Veiled Path, as the game shows him" style="width:100%;-webkit-mask-image:linear-gradient(180deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(180deg,transparent,#000 4%,#000 96%,transparent)"><figcaption class="t-small muted" style="margin-top:4px;text-align:center">Bookmark page 3, Omens in the Mist, in the game.</figcaption></figure>
+  </div>
+</div>
+<div class="wrap" style="margin-top:56px"><div class="idcard creed">
+  <div class="prose">
+  <h3 class="t-h2">The creed of the veil</h3>
+  <p>Ask a Liung what the gods are and they will smile, because you have already answered. The gods are what you were told. The temples are what you were told. The priest who blesses your bread was told it too, and none of them ever saw the face behind the words.</p>
+  <p>Outzdifft alone does not hide this. Outzdifft cannot be pictured, and the old teaching admits that every image of the divine is a comfort, and therefore a lie. The Liungs go further. The true picture is too large for an ordinary mind to hold, and no single lie can show it. But a multitude of lies, seen all at once, outlines its shape the way many shadows outline a figure no one can see. So the Liungs push themselves, and anyone near them, to see more lies at once: in the zdoun smoke, under the drums, in the broken light.</p>
+  <p>The deceit is not the priests' own. It comes from the gods, who rule by being believed. So the Liungs teach the one true word their god ever spoke: be ready. Take things into your own hands, as a witch does, and let no deceiving god rule you.</p>
+  </div>
+  <figure class="blend" style="margin:0 auto;max-width:380px"><img src="blog/the-veiled-dance/liungism-faith.jpg?v=2" alt="Liungism in the game: its tenets Mortification of the Flesh, Inner Journey and Sacred Lies" style="width:100%;-webkit-mask-image:linear-gradient(180deg,#000 90%,transparent);mask-image:linear-gradient(180deg,#000 90%,transparent)"><figcaption class="t-small muted" style="margin-top:4px;text-align:center">Liungism in the game: Mortification of the Flesh, Inner Journey, Sacred Lies.</figcaption></figure>
+</div></div></section>
+
+<!-- 5. pattern by pattern -->
+<section class="deep"><div class="narrow prose">
+  <p class="t-label kicker">Part five · The Veiled Path, pattern by pattern</p>
+  <h2 class="t-h1">What it is made of</h2>
+  <p>Each layer below is a pattern the Veiled Path shares with other Lineages, and under it, how that pattern turns out in the Veiled Path. There are around sixty patterns in all, and most are shared by only two to five Lineages, so no two Lineages are built alike.</p>
+</div>
+<div class="wrap"><div class="stack">
+  <div class="layer" style="--c:rgba(123,84,240,.55)"><h3 class="t-h3">Voices</h3><p>The Voices are travelling heretics: each carries its faith on the road. What it touches may change faith, and that faith is hard to wash out again.</p><p class="in-vp"><span class="t-label">In the Veiled Path</span>The Path spreads Liungism wherever its smoke goes, and a court that took it keeps it stubbornly. Where other Voices preach at a lord's court, the Path brings Smoke in the Hall: two of the lord's courtiers are given the full dance.</p></div>
+  <div class="layer" style="--c:rgba(98,40,200,.5)"><h3 class="t-h3">Voice faith</h3><p>Every Voice carries a whole faith of its own from the first day: a heresy of its parent religion, with its own virtues, sins and colour on the map.</p><p class="in-vp"><span class="t-label">In the Veiled Path</span>Liungism, a heresy within Zdifft and the darkest violet among its faiths. It prizes the cynical and the wrathful, scorns the calm, mortifies the flesh, and honours the witch, the possessed and the Smoke-Seer.</p></div>
+  <div class="layer" style="--c:rgba(167,150,211,.45)"><h3 class="t-h3">Feast</h3><p>The Lineage asks a lord to host a feast, or joins one that is already starting. Refusing has a price.</p><p class="in-vp"><span class="t-label">In the Veiled Path</span>The Veiled Dance, always in the lord's own hall, never at the camp: the Path slips into feasts that lords begin, or asks a lord through his spymaster to host one. For a lord who knows the Path, every invitation is a small puzzle: refuse and pay for it in standing and a little of his hold on his realm, but nobody comes home changed; accept and aim the risk, sending the knights you want hardened and keeping the heir you cannot lose at home.</p></div>
+  <div class="layer" style="--c:rgba(185,169,230,.40)"><h3 class="t-h3">Smoke Distribution</h3><p>What the smoke leaves on the guests: gifts, marks and harm. The Riders of Ghurcab share this pattern with a gentler hand.</p><p class="in-vp"><span class="t-label">In the Veiled Path</span>Zdoun smoke so thick that nobody can avoid it. The rite below shows what it does.</p></div>
+  <div class="layer" style="--c:rgba(228,196,106,.30)"><h3 class="t-h3">Camp</h3><p>The kind of camp the Lineage keeps, and the skills it favours.</p><p class="in-vp"><span class="t-label">In the Veiled Path</span>Freebooters, the quick of hand and the quick of mind: prowess and intrigue. Like every Lineage camp, it eats a little more than an ordinary one.</p></div>
+  <div class="layer" style="--c:rgba(120,90,200,.35)"><h3 class="t-h3">Witches</h3><p>Unites three Voices that accept witchcraft as Witch-Kin, who hold each other close and share a gathering.</p><p class="in-vp"><span class="t-label">In the Veiled Path</span>Liungism accepts witchcraft where the other Zdifft faiths shun it. The Path stands with the Sisters of the Squall and the Revel of Undoing, and a guest may leave the Dance a witch.</p></div>
+  <div class="layer" style="--c:rgba(143,174,106,.30)"><h3 class="t-h3">Pay or else</h3><p>Some Lineages make a threat as well as an offer: pay, or something comes. A rival can hire the threat.</p><p class="in-vp"><span class="t-label">In the Veiled Path</span>The Bitter Veil: where the Path bears a grudge, a lord hears that sickness is coming. He pays, or a real sickness takes root in his lands, and it can spread.</p></div>
+  <div class="layer" style="--c:rgba(200,56,74,.30)"><h3 class="t-h3">Lineage mark</h3><p>The rarest gift of a Lineage's activity: a guest who took part may leave with the Lineage's own mark, a lasting trait reminiscent of the Lineage's own.</p><p class="in-vp"><span class="t-label">In the Veiled Path</span>Veil-Seer: a guest who saw the many lies at once in the smoke and the drums, and kept a clear head. Its trait recalls the Path's own: a schemer's edge and an enduring, steady mind.</p></div>
+  <div class="layer" style="--c:rgba(185,169,230,.22)"><h3 class="t-h3">Easter egg</h3><p>Every Lineage hides one.</p><p class="in-vp"><span class="t-label">In the Veiled Path</span>This one is left for you to find.</p></div>
+</div></div></section>
+
+<!-- 6. the rite -->
+<section><div class="narrow prose">
+  <p class="t-label kicker">Part six · The rite</p>
+  <h2 class="t-h1">The Veiled Dance</h2>
+  <p>The hall fills with zdoun smoke so thick that no one can avoid breathing it. The drummers start: many drums, each with its own texture, shifting against each other in a heavy, hypnotic beat, a dark feudal techno. A single hard light cuts through the fog and is broken again and again by the holder's staff and the drummers' long black sleeves, until the hall seems to strobe. In the middle, Nouhlicht moves with perfect, unnatural precision, sweeping the smoke from the urn toward the guests nearest to it. The guests see things. Some come out of it better than they went in. Some do not come out of it whole.</p>
+</div>
+<div class="wrap">
+  <div class="rite4 outcomes">
+    <div class="c-marks"><p class="t-label" style="color:#a48cf5">Marks of the veil</p><p>Above all, a turn to Liungism: the Veiled Path is a Voice, and its smoke carries its faith. Then possession, or a witch. Flaws to most faiths, virtues to the Liungs.</p></div>
+    <div class="c-gifts"><p class="t-label" style="color:#e4c46a">Gifts</p><p>Smoke-Seer, Clear Breath, and a lasting point of intrigue or prowess, though no one gains such points without end. Rarest of all, the Lineage's mark.</p></div>
+    <div class="c-harm"><p class="t-label" style="color:#c8384a">Harm</p><p>Sickness from the smoke. More rarely, a severe wound. The Path's own people never take the harm.</p></div>
+    <div class="d-holder"><div class="dial"><p class="t-label">The holder</p><div class="bar" style="--g:#7b54f0"></div><div class="ends t-small muted"><span>clumsy, plain</span><span>quick and cunning</span></div><p class="t-small" style="margin-top:8px">The holder's cunning shapes the likelihood of everything that happens in the rite, the marks included.</p></div></div>
+    <div class="d-body"><div class="dial"><p class="t-label">The dancing guest</p><div class="bar" style="background:linear-gradient(90deg,#c8384a,rgba(185,169,230,.10) 50%,#e4c46a)"></div><div class="ends t-small muted"><span>frail</span><span>strong and tireless</span></div><p class="t-small" style="margin-top:8px">Guests are drawn into the dance, and dancing is how a body carries so heavy a dose of zdoun. A strong body that can dance long comes out stronger and readier for the gifts; a weak one cannot hold the strain and takes the harm more often. The smoke sorts its guests.</p></div></div>
+  </div>
+</div>
+</section>
+
+<!-- 7. close -->
+<section class="glow"><div class="narrow prose" style="text-align:center">
+  <p class="t-label kicker">The trail they leave</p>
+  <h2 class="t-h1">How you know the Path passed here</h2>
+  <p>Small, stubborn pockets of deep violet faith. Courts along its road with Smoke-Seers, the possessed, a new witch or two, sharper spymasters and harder knights. A cough that follows the camp, and outbreaks in counties whose lords would not pay.</p>
+  <p style="margin-top:26px;display:flex;gap:28px;justify-content:center;flex-wrap:wrap"><a class="t-label" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3367924326" style="color:var(--gold)">Get Arikuri on the Steam Workshop</a><a class="t-label" href="https://discord.gg/qACUxNQgS2" style="color:var(--gold)">Talk about it on Discord</a></p>
+</div></section>
+
+<!-- trivia -->
+<section style="padding:10px 0 30px"><div class="narrow" style="text-align:center;opacity:.55"><p class="t-label">Trivia</p><p class="t-small muted" style="margin-top:8px">Of all thirty-one Lineages, the one the community picked happens, by pure coincidence, to be the one most reminiscent of the mod's own creator.</p></div></section>
+
+<footer><div class="wrap"><img src="img/wordmark.png" alt="Arikuri"><span class="t-small muted">Exoplanet Arikuri-1A, a total conversion mod for Crusader Kings III.</span><span class="t-small muted" style="margin-left:auto">Unofficial fan project. Crusader Kings III is a trademark of Paradox Interactive.</span></div></footer>
+<script>(function(){var t=document.querySelectorAll('.groups .grp'),p=document.querySelectorAll('.gpanel');function on(g){t.forEach(function(x){x.classList.toggle('on',x.dataset.g===g)});p.forEach(function(x){x.classList.toggle('on',x.dataset.g===g)})}t.forEach(function(x){x.addEventListener('mouseenter',function(){on(x.dataset.g)});x.addEventListener('focus',function(){on(x.dataset.g)});x.addEventListener('click',function(){on(x.dataset.g)})})})();</script>
+<!--seo:cf--><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "52ba7572e5cc4bedaf9f65e57b48e855"}'></script><!--/seo:cf-->
+</body>
+</html>
