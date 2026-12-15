@@ -234,6 +234,7 @@ footer img{height:48px;width:auto}
 .player label{display:flex;align-items:center;gap:8px;cursor:pointer;flex:none}
 .player input[type=checkbox]{width:18px;height:18px;accent-color:var(--violet)}
 .view{display:none}.view.on{display:block}
+.pframe{display:block;width:100%;height:100vh;border:0}
 @media(max-width:900px){.cvgrid{grid-template-columns:minmax(0,1fr)}.ty .bd{grid-template-columns:minmax(0,1fr)}.hero .copy{margin-left:0}}
 @media(max-width:700px){.labels{display:none}.bar .stat{margin-left:0}.player input[type=range]{width:70px}.player .vol-l,.player #prev{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -430,7 +431,7 @@ const swatches=c=>[...c.coa.d.slice(0,2),...c.coa.m.slice(0,3),...c.coa.l.slice(
 function civCard(c){return `<a class="cc" href="#civ-${c.key}"><div class="band2" style="background:${c.banner}"><div class="gl" style="${mask('card-'+c.key)}"></div><h3 class="t-h2">${esc(c.name)}</h3></div><div class="meta"><div class="t-label">${esc(c.homeland)}</div><div class="t-small muted rl" style="margin-top:6px">${c.religions.map(r=>`<span>${r.icon?`<img src="img/rel/${r.icon}.png" alt="">`:''}${esc(r.name)}</span>`).join('')}</div><div class="sw">${swatches(c)}</div></div></a>`}
 const foc=a=>(DATA.focus&&DATA.focus[a])?` style="object-position:${DATA.focus[a]}"`:'';
 const artOf=n=>n.art==='keyart'?'img/keyart.jpg':'art/'+n.art+'.jpg';
-function postCard(n,kind){return `<a class="nc" href="${n.page?n.page:`#${kind}-${n.id}`}"><img src="${artOf(n)}" alt="" loading="lazy"${foc(n.art)}><div class="b"><div class="t-label gold">${esc(n.version?('Version '+n.version):n.kind)} · ${esc(fmtDate(n.date))}</div><h3 class="t-h3">${esc(n.title)}</h3><div class="t-small muted">${esc(n.lead)}</div></div></a>`}
+function postCard(n,kind){return `<a class="nc" href="#${kind}-${n.id}"><img src="${artOf(n)}" alt="" loading="lazy"${foc(n.art)}><div class="b"><div class="t-label gold">${esc(n.version?('Version '+n.version):n.kind)} · ${esc(fmtDate(n.date))}</div><h3 class="t-h3">${esc(n.title)}</h3><div class="t-small muted">${esc(n.lead)}</div></div></a>`}
 const MOONS='<svg viewBox="0 0 26 26"><circle cx="9" cy="14" r="7" fill="#fae6cf"/><circle cx="19" cy="8" r="4" fill="none" stroke="#fae6cf" stroke-width="1.6"/></svg>';
 const EYE='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 24C9.5 15.5 16.2 11.5 24 11.5S38.5 15.5 44 24C38.5 32.5 31.8 36.500 24 36.500S9.5 32.5 4 24Z"/><circle cx="24" cy="24" r="7.2"/><circle cx="24" cy="24" r="2.6" fill="currentColor" stroke="none"/><path d="M24 4.500v3M11 8.500l1.800 2.600M37 8.500l-1.800 2.600" stroke-width="1.800"/></svg>';
 const loreIcon=l=>l.icon.t==='observer'?EYE:l.icon.t==='civ'?`<img class="g" src="img/icon-${l.icon.k}.png" alt="">`:MOONS;
@@ -456,7 +457,7 @@ function postView(kind,n){
   ${n.track?`<button class="btn line" data-track="${esc(n.track)}">Play the theme</button>`:''}
   ${(n.sections||[]).map(([h,its])=>`<h4 class="t-label obs">${esc(h)}</h4><ul>${its.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`).join('')}
   ${n.link?`<p style="margin-top:24px"><a class="btn line" href="${esc(n.link[1])}">${esc(n.link[0])}</a></p>`:''}
-  <nav class="pn">${prev?`<a class="t-small" href="${prev.page||`#${kind}-${prev.id}`}">← ${esc(prev.title)}</a>`:'<span></span>'}${next?`<a class="t-small" href="${next.page||`#${kind}-${next.id}`}">${esc(next.title)} →</a>`:''}</nav>
+  <nav class="pn">${prev?`<a class="t-small" href="#${kind}-${prev.id}">← ${esc(prev.title)}</a>`:'<span></span>'}${next?`<a class="t-small" href="#${kind}-${next.id}">${esc(next.title)} →</a>`:''}</nav>
   </article></div></div>`;
 }
 const palette=(coa,veil)=>[...coa.d.map((x,i)=>['d'+(i+1),x]),...coa.m.map((x,i)=>['m'+(i+1),x]),...coa.l.map((x,i)=>['l'+(i+1),x]),['veil',veil]].filter(p=>p[1]).map(([n,h])=>`<div><i style="background:${h}"></i><span class="t-label" style="letter-spacing:.04em;text-transform:none">${n} ${h}</span></div>`).join('');
@@ -591,7 +592,7 @@ function route(){
     nav='civilizations';title=c.name+' · Arikuri'}
   else if(h==='news'||h==='blog'||h==='lore'){listView(h);show('v-list');nav='chronicle';title=h[0].toUpperCase()+h.slice(1)+' · Arikuri'}
   else if(h.startsWith('lore-')){listView('lore',h.slice(5));show('v-list');nav='chronicle';title='Lore · Arikuri';top=false}
-  else if(/^(news|blog)-/.test(h)){const kind=h.slice(0,4),n=(kind==='news'?NEWS:BLOG).find(x=>x.id===h.slice(5));if(n&&n.page){location.replace(n.page);return}if(n){postView(kind,n);show('v-post');nav='chronicle';title=n.title+' · Arikuri'}else{location.hash=kind;return}}
+  else if(/^(news|blog)-/.test(h)){const kind=h.slice(0,4),n=(kind==='news'?NEWS:BLOG).find(x=>x.id===h.slice(5));if(n&&n.page){const v=$('v-post'),src=n.page+'?embed=1';if(!v.querySelector('iframe[data-src="'+src+'"]'))v.innerHTML=`<iframe class="pframe" data-src="${src}" src="${src}" title="${esc(n.title)}"></iframe>`;show('v-post');nav='chronicle';title=n.title+' · Arikuri'}else if(n){postView(kind,n);show('v-post');nav='chronicle';title=n.title+' · Arikuri'}else{location.hash=kind;return}}
   else if(h==='world'||h.startsWith('world-')){worldView();show('v-world');nav='world';title='The continent of Thekan · Arikuri';
     const t=h.slice(6),el=t&&$('w-'+t);if(el){top=false;requestAnimationFrame(()=>{el.scrollIntoView({block:'start'});if(el.classList.contains('wc')){el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600)}})}}
   else{show('v-home');if(homeMap){homeMap.reset();syncLegend(0)}
@@ -629,7 +630,7 @@ fetch('data/site.json').then(r=>r.json()).then(async d=>{
   lg.addEventListener('pointerover',e=>{const b=e.target.closest('button');if(b){homeMap.highlight(+b.dataset.id);syncLegend(+b.dataset.id)}});
   lg.addEventListener('pointerout',()=>{homeMap.highlight(0);syncLegend(0)});
   lg.addEventListener('click',e=>{const b=e.target.closest('button');if(b)location.hash='civ-'+CIVS[b.dataset.id-1].key});
-  addEventListener('hashchange',route);route();
+  addEventListener('message',e=>{if(e.data&&e.data.ariH){const f=document.querySelector('#v-post .pframe');if(f)f.style.height=e.data.ariH+'px'}});addEventListener('hashchange',route);route();
   if(window.__route)document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();const t=a.getAttribute('href');if(location.hash===t)route();else location.hash=t}});
 });
 }
